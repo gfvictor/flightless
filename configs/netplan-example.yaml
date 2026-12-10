@@ -1,0 +1,12 @@
+network:
+  version: 2
+  wifis:
+    wlp3s0:
+      dhcp4: true
+      dhcp6: true
+      accept-ra: true
+      access-points:
+        "SSID":
+          auth:
+            key-management: psk
+            password: **********
